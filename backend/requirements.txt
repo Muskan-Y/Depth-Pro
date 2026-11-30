@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pillow
+numpy
+opencv-python
+ultralytics
+torch
+depth-pro @ git+https://github.com/apple/ml-depth-pro
+python-multipart
